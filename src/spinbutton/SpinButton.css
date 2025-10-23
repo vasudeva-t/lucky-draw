@@ -1,0 +1,19 @@
+.spin-div{
+    /* margin: 50%; */
+    /* align-items: center; */
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+
+.spin-btn{
+    padding: 30px;
+    border-radius: 50%;
+    border: 0.5px solid #555555;
+}
+
+.spin-btn:hover{
+    cursor: pointer;
+    box-shadow: 2px 2px 5px #555555;
+}
